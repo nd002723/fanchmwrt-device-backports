@@ -312,9 +312,8 @@ diff --git a/target/linux/mediatek/image/filogic.mk b/target/linux/mediatek/imag
 index efbe0c51dd5..6077ba53123 100644
 --- a/target/linux/mediatek/image/filogic.mk
 +++ b/target/linux/mediatek/image/filogic.mk
-@@ -1014,6 +1014,27 @@ define Device/comfast_cf-wr632ax-ubootmod
+@@ -1014,5 +1014,26 @@ define Device/comfast_cf-wr632ax-ubootmod
  endef
- TARGET_DEVICES += comfast_cf-wr632ax-ubootmod
  
 +define Device/comfast_cf-xr186
 +  DEVICE_VENDOR := COMFAST

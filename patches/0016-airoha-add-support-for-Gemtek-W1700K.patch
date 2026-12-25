@@ -679,7 +679,7 @@ index 497c7acacfd..8f1cd49e06e 100644
 @@ -42,3 +42,38 @@ define Device/airoha_an7581-evb-emmc
    ARTIFACTS := preloader.bin bl31-uboot.fip
  endef
- TARGET_DEVICES += airoha_an7581-evb-emmc
+ TARGET_DEVICES += airoha_an7581-evb-multievb
 +
 +define Device/gemtek_w1700k-ubi
 +  DEVICE_VENDOR := Gemtek
